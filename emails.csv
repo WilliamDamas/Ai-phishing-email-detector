@@ -1,0 +1,7 @@
+text,label
+"URGENT verify your account now",phishing
+"Click here to reset your password",phishing
+"Your bank account is locked",phishing
+"Meeting at 3pm tomorrow",safe
+"Your package has been delivered",safe
+"Let's have lunch this weekend",safe
